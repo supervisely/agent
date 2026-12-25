@@ -46,8 +46,8 @@ jobs:
           . venv/bin/activate
           python workflow/release_models.py
         env:
-          SERVER_ADDRESS: ${{ inputs.SERVER_ADDRESS }}
-          API_TOKEN: ${{ secrets.API_TOKEN }}
+          SUPERVISELY_PROD_SERVER_ADDRESS: ${{ inputs.SERVER_ADDRESS }}
+          SUPERVISELY_PROD_API_TOKEN: ${{ secrets.API_TOKEN }}
           MODELS_PATH: ${{ inputs.MODELS_PATH }}
           DET_MODELS_PATH: ${{ inputs.DET_MODELS_PATH }}
           FRAMEWORK: ${{ inputs.FRAMEWORK }}
